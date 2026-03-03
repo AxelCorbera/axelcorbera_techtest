@@ -88,6 +88,13 @@ lib/
 - Dart SDK **≥ 3.5** (incluido con Flutter)
 - Conexión a internet (la app consume `https://pokeapi.co/api/v2/`)
 
+### Descarga el proyecto
+
+```bash
+# Cloná el proyecto con el siguiente comando
+git clone https://github.com/AxelCorbera/axelcorbera_techtest.git
+```
+
 ### Ejecutar
 
 ```bash
