@@ -144,7 +144,7 @@ Para agregar un nuevo idioma:
 Se utilizó GitHub Copilot (Claude Sonnet) durante el desarrollo para:
 
 - Generar el esqueleto de la estructura de carpetas de Clean Architecture y los archivos de boilerplate.
-# Para este punto se realizaron modificaciones: Al determinar que el tamaño del proyecto es chico, se decidio utilizar una unica Feature, en vez de separar cada pantalla en su Feature correspondiente
+Para este punto se realizaron modificaciones: Al determinar que el tamaño del proyecto es chico, se decidio utilizar una unica Feature, en vez de separar cada pantalla en su Feature correspondiente
 - Producir los archivos de traducción ARB para ambos locales.
 - Escribir los stubs de tests unitarios con `mockito`.
 - Diagnosticar y corregir warnings de `flutter analyze` (imports no utilizados, `invalid_annotation_target` en parámetros de factory de Freezed, etc.).
