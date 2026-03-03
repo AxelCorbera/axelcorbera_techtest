@@ -1,0 +1,117 @@
+/// Traducciones locales de los 18 tipos de Pokémon.
+/// Añadir aquí nuevos idiomas según sea necesario.
+class PokemonTypeTranslations {
+  PokemonTypeTranslations._();
+
+  static const Map<String, Map<String, String>> _translations = {
+    'en': {
+      'normal': 'Normal',
+      'fire': 'Fire',
+      'water': 'Water',
+      'electric': 'Electric',
+      'grass': 'Grass',
+      'ice': 'Ice',
+      'fighting': 'Fighting',
+      'poison': 'Poison',
+      'ground': 'Ground',
+      'flying': 'Flying',
+      'psychic': 'Psychic',
+      'bug': 'Bug',
+      'rock': 'Rock',
+      'ghost': 'Ghost',
+      'dragon': 'Dragon',
+      'dark': 'Dark',
+      'steel': 'Steel',
+      'fairy': 'Fairy',
+    },
+    'es': {
+      'normal': 'Normal',
+      'fire': 'Fuego',
+      'water': 'Agua',
+      'electric': 'Eléctrico',
+      'grass': 'Planta',
+      'ice': 'Hielo',
+      'fighting': 'Lucha',
+      'poison': 'Veneno',
+      'ground': 'Tierra',
+      'flying': 'Volador',
+      'psychic': 'Psíquico',
+      'bug': 'Bicho',
+      'rock': 'Roca',
+      'ghost': 'Fantasma',
+      'dragon': 'Dragón',
+      'dark': 'Siniestro',
+      'steel': 'Acero',
+      'fairy': 'Hada',
+    },
+    'ja': {
+      'normal': 'ノーマル',
+      'fire': 'ほのお',
+      'water': 'みず',
+      'electric': 'でんき',
+      'grass': 'くさ',
+      'ice': 'こおり',
+      'fighting': 'かくとう',
+      'poison': 'どく',
+      'ground': 'じめん',
+      'flying': 'ひこう',
+      'psychic': 'エスパー',
+      'bug': 'むし',
+      'rock': 'いわ',
+      'ghost': 'ゴースト',
+      'dragon': 'ドラゴン',
+      'dark': 'あく',
+      'steel': 'はがね',
+      'fairy': 'フェアリー',
+    },
+    'fr': {
+      'normal': 'Normal',
+      'fire': 'Feu',
+      'water': 'Eau',
+      'electric': 'Électrik',
+      'grass': 'Plante',
+      'ice': 'Glace',
+      'fighting': 'Combat',
+      'poison': 'Poison',
+      'ground': 'Sol',
+      'flying': 'Vol',
+      'psychic': 'Psy',
+      'bug': 'Insecte',
+      'rock': 'Roche',
+      'ghost': 'Spectre',
+      'dragon': 'Dragon',
+      'dark': 'Ténèbres',
+      'steel': 'Acier',
+      'fairy': 'Fée',
+    },
+    'de': {
+      'normal': 'Normal',
+      'fire': 'Feuer',
+      'water': 'Wasser',
+      'electric': 'Elektro',
+      'grass': 'Pflanze',
+      'ice': 'Eis',
+      'fighting': 'Kampf',
+      'poison': 'Gift',
+      'ground': 'Boden',
+      'flying': 'Flug',
+      'psychic': 'Psycho',
+      'bug': 'Käfer',
+      'rock': 'Gestein',
+      'ghost': 'Geist',
+      'dragon': 'Drache',
+      'dark': 'Unlicht',
+      'steel': 'Stahl',
+      'fairy': 'Fee',
+    },
+  };
+
+  /// Devuelve el nombre traducido del tipo para el [locale] dado.
+  /// Si el locale no está soportado, usa 'en' como fallback.
+  static String translate(String type, String locale) {
+    final localeMap = _translations[locale] ?? _translations['en']!;
+    return localeMap[type] ??
+        _translations['en']![type] ??
+        (type[0].toUpperCase() + type.substring(1));
+  }
+}
